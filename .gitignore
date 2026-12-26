@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+..env
+dubai_taxi_fares.csv
+cv_results.csv
+eda_fare_relationships.png
+feature_importance.csv
+largest_test_errors.csv
+suspicious_fares.csv
